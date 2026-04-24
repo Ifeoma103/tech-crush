@@ -15,6 +15,8 @@ console.log(comma)
 let join = comma.join("-")
 console.log(join)
 
+console.log( "Ifejika Ifeoma Faith".split(' ').join("-"))
+
 //to search for a particular string after it has been split
 //challenge 3
 const url = "/api/v1/users"

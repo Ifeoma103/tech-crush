@@ -14,9 +14,7 @@ fruits.forEach(function(fruit){console.log("i eat" + fruit)})
 //map methods
 let scores = [90, 80, 70, 60, 50]
 //let newScores = scores.map(score => score + 5 or return score + 5) //arrow function
-let newScores = scores.map(x => {console.log("as a good teacher, i want to add 5 marks to all my students")
-    return x + 5
-})
+let newScores = scores.map(x => { console.log("as a good teacher, i want to add 5 marks to all my students"); return x + 5 })
 console.log(newScores)
 
 let students  = ["esther", "john", "doe", "jane", "smith"]
@@ -46,12 +44,13 @@ console.log(total);
 let grandTotal = cartPrices.reduce( (acc, price) => { return acc + price;}, 0);
 console.log(grandTotal);
 
-//Push, Pop. Shift and Unshift
+//Push, Pop, Shift and Unshift
 let colors = ['red', "blue", "green"];
 let lastRemove = colors.pop()
 let firstRemove = colors.shift()
 let newLength = colors.unshift("purple");
-colors.push("yellow");
+let one = colors.push("yellow");
 console.log(lastRemove);
 console.log(firstRemove);
+console.log(newLength);
 console.log(newLength);

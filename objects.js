@@ -7,23 +7,31 @@ let arr = [1, 2, 3, 4, 5];
 arr[3] //4
 
 let employee = { personnel: " Tunde Balogun", role: "Backend Developer", salary: 500000, city:"Lagos"};
-let newName = employee.personnel
-let neweRole = employee["role"]
+//WITHOUT DESTRUCTURING(LONG WAY)
+let newPersonnel = employee.personnel
+let newRole = employee["role"]
 
-const {name, role, salary, city} = employee
+//Destructuring is breaking into smaller bits or assigning to variables
+//WITH DESTRUCTURING(SHORT AND CLEAN!)
+const {personnel,role, salary, city } = employee //Then console log it
 console.log(personnel)
 console.log(role)
 console.log(salary)
 console.log(city)
 
+//Renaming while destructuring
 let courses = { CSC401:"Data Structures", CSC402:"Algorithns", CSC403:"Operating Systems", CSC404:"Database Systems"}
-let {CSC401: CSC400} = coursesconsole.log(CSC400)
+let {CSC401: CSC400} = courses
+console.log(CSC400)
 
 let person = { name:"Amina", Opay: true,}
-let {opay:palmpay, name:myName} = person
 console.log( person)
+let {Opay:palmpay, name:myName} = person
 console.log( palmpay)
 console.log( myName)
+
+/*git config --global user.name "Ifeoma103"
+"git config --global user.email "faithful.faith103@gmail.com*/
 
 let profile = {name:"Ada", age:33};
 

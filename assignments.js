@@ -96,7 +96,7 @@ let highAges = ages.filter((age) => {return age >= 18})
 console.log(highAges)
 
 const fourthNumber = [10, 15, 20, 25, 30];//use fiter to get new array that are greater than 20
-let aboveTwenty = fourthNumber.filter((number) => {return number > 20})
+let aboveTwenty = fourthNumber.filter((number) => {return number > 20})//.map((x) => {return x * 2})
 let newFourthNumber = aboveTwenty.map(( number => number * 2)) //use map to double the remaining array
 console.log(aboveTwenty)
 console.log(newFourthNumber)
